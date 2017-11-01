@@ -26,7 +26,7 @@ In the low range there is a strong thermal drive with my heat, so I can use the 
 
 The HP8485A works from -30dBm to +20dBm, so you can use this power sensor for small signal power amplifier.
 
-I think, that other signal generator works to, the GPIB commands for the HP436a are very strange. If you want to test other equipment, the init.h and the hp8648c_hp436a-sweeper.h contains the limit and some enumerations.
+I think, that other signal generator works to, the GPIB commands for the HP436a are very strange. If you want to test other equipment, the init.h and the hp8648c_hp436a-sweeper.h contains the limits and some enumerations.
 
 # Todo:
 * Automatic store and read the last configure
