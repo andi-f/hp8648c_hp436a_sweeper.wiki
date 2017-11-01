@@ -26,3 +26,10 @@ In the low range there is a strong thermal drive with my heat, so I can use the 
 
 The HP8485A works from -30dBm to +20dBm, so you can use this power sensor for small signal power amplifier.
 
+#Todo:
+* Automatic store and read the last configure
+* Append two curves from different power sensors
+* Calibration curve for different sensors
+* Calibrate external attenuator 
+* Variable settings for RMSD
+* ?
