@@ -33,5 +33,5 @@ I think, that other signal generator works to, the GPIB commands for the HP436a 
 * Append two curves from different power sensors
 * Calibration curve for different sensors
 * Calibrate external attenuator 
-* Variable settings for RMSD
+* Variable settings for RMSD (Done)
 * ?
